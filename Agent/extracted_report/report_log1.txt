@@ -1,0 +1,1 @@
+agent: Agent-1file: log1.txtemails: ['sudheermuth5@gmail.com']dates: ['12-09-2026']codes: []keywords: ['TOP-SECRET']preview: Agent007 Contacted o
